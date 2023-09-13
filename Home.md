@@ -1,1 +1,4 @@
-* [Tech Journal #1 for Lab 2-1]
+# Brandon's Tech Journal
+## Course Journal
+* [[Lab 2-1]]
+* [[Lab 2-2]]
