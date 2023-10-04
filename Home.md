@@ -4,3 +4,4 @@
 * [[Lab 3-2]]
 * [[Lab 5-1 Enterprise]]
 * [[Lab 6-1 NET]]
+* [[Lab 6-2 NET]]
