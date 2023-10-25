@@ -6,3 +6,4 @@
 * [[Lab 6-1 NET]]
 * [[Lab 6-2 NET]]
 * [[Lab 8-1 NET]]
+* [[Lab 9-2 NET]]
